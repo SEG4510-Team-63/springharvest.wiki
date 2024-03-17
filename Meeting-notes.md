@@ -25,7 +25,7 @@ Any specific security testing requirements that team should adhere to?
 Question on should the graph API's concepts and components should be separated from the Rest's in the process of developing
 - Yes, user might be concerned about taking too many dependencies into the project that cna make the memory unnessarily big and complex => Strong recommendaiton to make graphAPI a separated component under a folder.
 
-Client meeting 3 - Feb 25th, 2024
+# Client meeting 3 - Feb 25th, 2024
 Showcasing what has been developed so far:
 - Organized the different domains into separated folders for the comprehensiveness of the project and also for the pleasing work pattern of customer.
 - Basics about queries has been implemented, nothing further.
