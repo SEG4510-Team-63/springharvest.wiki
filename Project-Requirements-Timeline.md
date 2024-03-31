@@ -33,3 +33,31 @@
 * Re-enable GitHub Actions after forking the repository.
 * Investigate SonarCloud for reporting on code quality and code coverage.
 * Explore options for conserving memory usage, such as determining where package assets are stored (e.g., MavenCentral, GitHub, Nexus) and considering pricing implications.
+
+# Client Meeting 2 - Feb 11th, 2024
+## Achieve 80% Test Coverage for Critical Functions:
+* Critical functions identified for testing.
+* Emphasis on achieving 80% test coverage within the first semester.
+* Testing strategies to be developed and implemented for both existing and new code.
+## Modular API Structure for REST and GraphQL Components:
+* Separate REST and GraphQL components to maintain modularity.
+* Avoid importing unnecessary dependencies to prevent memory bloat and vulnerability risks.
+* Consideration for the organization of sub-modules to facilitate ease of development and maintenance.
+## Flexibility and Experimentation:
+* Agile approach encouraged for task assignment and project organization.
+* Flexibility granted for individual preferences in code organization.
+* Experimentation with different structures and strategies encouraged for optimal implementation.
+## Security Considerations:
+* No specific security testing requirements identified initially.
+* Focus on component development rather than security features.
+* Option to incorporate security features as needed based on project requirements.
+## Clarity in Testing Strategies:
+* Clear understanding of testing requirements and strategies among team members.
+* Collaboration on testing implementation to ensure comprehensive coverage.
+* Emphasis on maintaining code quality and clarity for external developers using the repository.
+## Iterative Refinement of Project Structure:
+* Continual refinement of project structure based on feedback and evolving requirements.
+* Regular check-ins to review progress and address emerging issues or challenges.
+* Iterative development approach to refine code organization and implementation strategies.
+
+Client Meeting 3 - 
