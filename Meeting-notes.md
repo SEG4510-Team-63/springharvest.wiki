@@ -99,3 +99,20 @@ Gilles explained that custom scalar creation isn't necessary unless special func
 * He offered assistance with code cleanup and optimization.
 ## Additional Questions:
 Billy assured that the current progress is satisfactory.
+
+# Client Meeting 4 - March 10th, 2024
+## Testing Issues:
+* Difficulties encountered with running tests for a component.
+* Tests failing on one side, requiring troubleshooting.
+## Dependency Upgrades:
+* Billy is working on upgrading dependencies in the Spring Harvest project.
+* Encouragement for team members to keep their projects updated to prevent merge conflicts.
+## Troubleshooting:
+Guidance provided by Billy on removing specific plugins from project configuration to address the testing issue.
+## Understanding Test Structure:
+Explanation given by Billy regarding the structure of test files and their relationship to the Spring Boot application.
+## Collaboration and Support:
+* Assurance from Billy regarding availability for assistance outside scheduled meetings.
+* Encouragement for team members to communicate openly about issues and seek help when needed.
+## Testing Approaches:
+Recommendation from Billy to utilize JUnit 5 annotations for unit testing instead of Spring Boot-specific annotations, considering the project's component nature.
