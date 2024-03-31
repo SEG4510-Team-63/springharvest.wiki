@@ -35,60 +35,76 @@
 * Explore options for conserving memory usage, such as determining where package assets are stored (e.g., MavenCentral, GitHub, Nexus) and considering pricing implications.
 
 # Client Meeting 2 - Feb 11th, 2024
-## Achieve 80% Test Coverage for Critical Functions:
+## Achieve 80% Test Coverage for Critical Functions
 * Critical functions identified for testing.
 * Emphasis on achieving 80% test coverage within the first semester.
 * Testing strategies to be developed and implemented for both existing and new code.
-## Modular API Structure for REST and GraphQL Components:
+## Modular API Structure for REST and GraphQL Components
 * Separate REST and GraphQL components to maintain modularity.
 * Avoid importing unnecessary dependencies to prevent memory bloat and vulnerability risks.
 * Consideration for the organization of sub-modules to facilitate ease of development and maintenance.
-## Flexibility and Experimentation:
+## Flexibility and Experimentation
 * Agile approach encouraged for task assignment and project organization.
 * Flexibility granted for individual preferences in code organization.
 * Experimentation with different structures and strategies encouraged for optimal implementation.
-## Security Considerations:
+## Security Considerations
 * No specific security testing requirements identified initially.
 * Focus on component development rather than security features.
 * Option to incorporate security features as needed based on project requirements.
-## Clarity in Testing Strategies:
+## Clarity in Testing Strategies
 * Clear understanding of testing requirements and strategies among team members.
 * Collaboration on testing implementation to ensure comprehensive coverage.
 * Emphasis on maintaining code quality and clarity for external developers using the repository.
-## Iterative Refinement of Project Structure:
+## Iterative Refinement of Project Structure
 * Continual refinement of project structure based on feedback and evolving requirements.
 * Regular check-ins to review progress and address emerging issues or challenges.
 * Iterative development approach to refine code organization and implementation strategies.
 
 # Client Meeting 3 - Feb 25th, 2024
-## Automated Documentation Generation:
+## Automated Documentation Generation
 The system should support automated documentation generation for the API, allowing users to access comprehensive information about schemas, queries, mutations, and their purposes.
-## Implementation of Testing Framework:
+## Implementation of Testing Framework
 A testing framework needs to be implemented to ensure the reliability and correctness of the codebase, including tests for GraphQL queries, mutations, and abstract modules.
-## Test Coverage:
+## Test Coverage
 The testing framework should provide sufficient test coverage to verify the functionality of GraphQL queries and mutations, including both successful responses and error handling.
-## Abstract Module Testing:
+## Abstract Module Testing
 Thorough testing of abstract modules is necessary to ensure their functionality and reusability. Concrete implementations or subclasses should be created for effective testing.
-## Query Optimization:
+## Query Optimization
 Considerations should be made for optimizing queries, especially for complex queries. The system should handle complex queries efficiently, possibly through the use of native SQL queries where necessary.
-## Code Refactoring:
+## Code Refactoring
 Refactoring may be needed to reduce duplication and improve code maintainability. Opportunities to reuse common code between modules and abstract repetitive tasks should be identified.
-## Development of Search Component:
+## Development of Search Component
 The search component should be developed, possibly utilizing the search submodule to enable querying any entity by any attribute within the same request.
-## DevOps Support:
+## DevOps Support
 Consideration should be given to DevOps support for the project, ensuring smooth deployment and integration processes.
-## Continuous Improvement:
+## Continuous Improvement
 The team should strive for continuous improvement, addressing blockers promptly and seeking assistance when needed to overcome development challenges.
-## Collaborative Environment:
+## Collaborative Environment
 Foster a collaborative environment where team members can share progress, ask questions, and provide support to achieve project goals effectively.
 
 # Client Meeting 4 - March 10th, 2024
-## Integration with Testing Frameworks:
+## Integration with Testing Frameworks
 * Integration with popular testing frameworks such as JUnit, TestNG, or Selenium.
 * Compatibility with a wide range of testing tools.
-## Test Case Management:
+## Test Case Management
 * Comprehensive test case management capabilities, including creation, modification, and execution.
 * Organization of test cases into suites and categories.
-## Error Tracking and Reporting:
-* Tracking and reporting of test results, including capturing and documenting errors.
-* Detailed test reports providing insights into test coverage and pass/fail status.
+## Error Tracking and Reporting
+## Resolve Authorization Errors for Repository Synchronization
+* Address issues hindering the synchronization of repositories due to authorization errors.
+* Ensure seamless access to repository data without encountering authentication hurdles.
+## Implement Commit Discarding Mechanism
+* Develop a feature allowing users to discard commits before initiating a pull request.
+* Enable users to review and remove unnecessary commits to maintain code integrity and clarity.
+## Address Access Denied Errors for Repository Features
+* Investigate and rectify instances where users encounter "access denied" errors when accessing specific repository features such as "spring harvest."
+* Ensure consistent access to all repository functionalities without encountering permission-related obstacles.
+## Implement Filtering and Pagination for GraphQL Queries
+* Integrate filtering and pagination functionality into GraphQL queries to enhance data retrieval efficiency.
+* Allow users to specify search criteria and limit the amount of data returned, improving performance and reducing unnecessary data transfer.
+## Resolve Access Control Issues for Pull Requests
+* Address access control errors preventing users from opening pull requests due to insufficient permissions.
+* Ensure that users with appropriate authorization can initiate pull requests without encountering access denied errors, thereby streamlining the development workflow.
+## Enhance API Responses with Pageable Data Structures
+* Improve API response handling by implementing pageable data structures to control the amount of data fetched.
+* Utilize pageable responses to optimize performance, reduce resource usage, and enhance overall scalability of the application.
