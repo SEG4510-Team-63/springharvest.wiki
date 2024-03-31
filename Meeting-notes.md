@@ -116,3 +116,35 @@ Explanation given by Billy regarding the structure of test files and their relat
 * Encouragement for team members to communicate openly about issues and seek help when needed.
 ## Testing Approaches:
 Recommendation from Billy to utilize JUnit 5 annotations for unit testing instead of Spring Boot-specific annotations, considering the project's component nature.
+## Syncing Problem
+* Attempted to sync the repository but encountered challenges, including authorization errors.
+* Discussed the need to fix the syncing issue and address the authorization error.
+## Disabling Automated Version Upgrade
+* Identified the need to disable the automated version upgrade triggered by GitHub actions.
+* Proposed disabling the automated version upgrade to resolve the authorization error.
+## Long-term Solution for Syncing and Permissions
+* Discussed the need to investigate and implement a better long-term solution for syncing and permissions.
+* Considered creating a special branch for pushing code to bypass authorization issues.
+## Learning GitHub Actions and Workflows
+* Recognized the importance of learning GitHub actions and workflows to streamline processes.
+* Planned to conduct research and discuss GitHub actions and workflows in future meetings.
+## Resolving Code Conflicts
+* Shared strategies for resolving code conflicts within the repository.
+* Emphasized the importance of collaborating on resolving code conflicts efficiently.
+## GitHub Permissions and Code Owners
+* Investigated GitHub permissions and the impact of the code owners' file on repository contributions.
+* Identified potential issues with GitHub permissions and code owners' file settings.
+## Setting Up for Open-Source Contributions
+* Emphasized the importance of setting up the project for open-source contributions.
+* Planned to explore and implement standard procedures for open-source contribution workflows.
+## Branch Management:
+* Proposal made to create a dummy branch to resolve conflicts before merging into the main branch.
+* Preference expressed to integrate changes directly into the main branch to streamline the process and reduce PRs.
+* Concerns raised regarding access rights and organizational constraints affecting branch management.
+* Agreement reached to proceed with the current approach while addressing access issues.
+## API Design and Pagination:
+* Emphasis placed on optimizing API data retrieval for performance and cost efficiency.
+* Discussion focused on implementing pageable responses and avoiding fetching entire datasets.
+* Progress shared on extending base entity schemas for consistent data handling.
+* Examples provided on using GraphQL filters and expressions for targeted data retrieval.
+* Interest expressed in potentially replacing a separate search engine with GraphQL-based filtering.
