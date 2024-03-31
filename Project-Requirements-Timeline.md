@@ -6,3 +6,5 @@
 * Aim for at least 80% test coverage for all components in SpringHarvest. Investigate testing strategies for abstract code submodules.
 * Implement and learn the criteria search components by creating a new entity domain under the "rest" example. Explore ways to extend criteria search capabilities beyond one degree of separation.
 * Re-enable GitHub Actions for the forked repository. Explore SonarCloud for reporting on code quality and coverage. Investigate memory usage optimization and decide on the storage location for package assets (MavenCentral, GitHub, Nexus, etc.).
+
+# Client Meeting 1
