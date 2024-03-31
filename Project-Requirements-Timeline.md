@@ -60,7 +60,7 @@
 * Regular check-ins to review progress and address emerging issues or challenges.
 * Iterative development approach to refine code organization and implementation strategies.
 
-Client Meeting 3 - Feb 25th, 2024
+# Client Meeting 3 - Feb 25th, 2024
 ## Automated Documentation Generation:
 The system should support automated documentation generation for the API, allowing users to access comprehensive information about schemas, queries, mutations, and their purposes.
 ## Implementation of Testing Framework:
