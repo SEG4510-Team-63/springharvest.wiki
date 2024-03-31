@@ -1,16 +1,38 @@
-# Client emeting 1 - Jan 28th, 2024
-- First question is about how members were not able to run the application using docker. Billy suggested that the new update of docker has a breaking change with spring boots ability to spin up Docker and composers automatically => need to run the database behind the scene before starting everything.
-- Billy then moved on to show how to fix it: navigate to the docker compose file using the terminal => run "docker compose up" => the postgres database that the application is using should be spun up.
-- Started sharing screen since the team still can't access UI after the same steps => reason is API has been spun up => proceed to spin up API.
-- 2 steps: 
-	spin up the docker in compose file
-	spin up API with bootRun
-- When do bootRun command in the terminal, one needs to specify the sub-module that is being looked at since the project has a lot of folders.
-- Early start to graphQL would help since it is a big step.
-- Continuous integration when coding the graphQL depends on how the pckages are set up.
-- Where to start with API. Under example foler, create a rest section and a graph section so that they don't interfere => understand what graphQL does. Then build up from there, find what can be reused, what will graphQL work better at then RestAPI.
-- Walkthrough the current test model of the project.
-- Walkthrough what GitHub action is.
+# Client meeting 1 - Jan 28th, 2024
+## Docker Compose Issue:
+* Identified an issue with Docker Compose setup due to a breaking change in Docker.
+* Billy suggested ensuring the database starts before spinning up the application to resolve the issue.
+* Recommended documenting troubleshooting steps for common errors like port conflicts.
+## GitHub Automations:
+* Discussed the need to standardize contributor processes using GitHub automations.
+* Agreed to benchmark existing open-source projects on GitHub to understand best practices for managing contributions, issue tracking, and releases.
+* Planned to automate tasks such as issue labeling, pull request reviews, and milestone tracking.
+## Documentation Centralization:
+* Emphasized the importance of centralizing project documentation for accessibility and organization.
+* Considered tools like GitHub Wiki or Swim for centralized documentation.
+* Highlighted the need to include setup instructions, usage guidelines, and contribution guidelines in the documentation.
+## GraphQL Implementation:
+* Decided to implement an example GraphQL API under the "examples" package.
+* Planned to move the existing REST API submodule to a new submodule under "examples" to separate it from the GraphQL implementation.
+* Agreed to follow Gradle documentation for structuring the project for multi-project builds.
+## Test Coverage:
+* Set a goal of achieving at least 80% test coverage for all components in SpringHarvest.
+* Discussed challenges related to testing abstract code components and explored strategies to overcome them.
+## Criteria Search Components:
+* Explored the use of criteria search components in the project.
+* Planned to implement a new entity domain under the "rest" example to practice using the search components.
+## DevOps Setup:
+* Identified the need to re-enable GitHub Actions after forking the repository.
+* Considered SonarCloud for reporting on code quality and coverage.
+* Discussed optimizing memory usage and exploring options for storing package assets.
+## Next Steps:
+* Implement Docker Compose fixes and document the process.
+* Research and implement GitHub automations.
+* Centralize project documentation using selected tools.
+* Begin GraphQL API implementation and refactor REST API submodule.
+* Focus on achieving test coverage goals.
+* Experiment with criteria search components.
+* Set up DevOps tools for continuous integration and code quality monitoring.
 
 # Client meeting 2 - Feb 11th, 2024
 Question about 80% testing, what are the important funcitons to test?
