@@ -60,18 +60,42 @@
 * Continual refinement of project structure and testing strategies based on feedback and evolving requirements.
 
 # Client meeting 3 - Feb 25th, 2024
-Showcasing what has been developed so far:
-- Organized the different domains into separated folders for the comprehensiveness of the project and also for the pleasing work pattern of customer.
-- Basics about queries has been implemented, nothing further.
-- Reusing the logics behind the entities so the team can just focus ont he controllers.
-- One benefit of graphQL is underfitting and overfitting. You get the exact data that you need.
-- Customer interested in how graphQL can make very complex queries to the database.
-- Billy tried the complex examples in the Rest service, but it resulted in huge overhead. Reason is the nesting of entities happening.
-
-Showcasing the graphQL UI when testing.
-
-- Billy suggested that tests should be implemented before diving in too far into filters or other features to build on. It is easier 
-- The team stated that we are working on the abstract testing. Plan is to invode/write subclasses so we can test the abstract code
-
-Question about the use of native queries
-- Not ideal since this can result in repeated modifications in similar lines when there are changes. This should defer to the search engine.
+## Discussion on GraphQL Implementation:
+* Billy and the team are discussing the implementation of GraphQL in their project.
+* They discuss using Docker, Postgres, and Liquibase in their setup.
+## Domain Logic Separation:
+* Billy mentions the importance of separating the logic for different domains, such as authors and books.
+## * The team plans to have each entity in a separate schema to improve understanding and organization.
+## GraphQL Functionality:
+* The team acknowledges that their GraphQL implementation is still basic, lacking mutations and subscriptions.
+* Billy emphasizes the benefits of GraphQL in reducing over-fetching and under-fetching of data compared to REST APIs.
+## Data Transfer Objects (DTOs):
+Discussion about the need for DTOs (Data Transfer Objects) in GraphQL and how they differ from entities.
+## Complex Use Cases:
+* Billy expresses interest in exploring complex use cases for GraphQL to leverage its capabilities fully.
+* The team plans to implement more complex GraphQL queries to demonstrate its potential.
+## Search Functionality:
+Billy suggests exploring how GraphQL can handle complex search functionalities, potentially replacing existing search modules.
+## Schema Complexity Management:
+They discuss using GraphQL interfaces and fragments to manage schema complexity efficiently.
+## API Documentation:
+* Billy mentions the possibility of documenting the GraphQL API directly within the GraphQL UI.
+* They discuss the relevance of Swagger for GraphQL documentation and decide to explore it further.
+* The team plans to document their GraphQL API within the GraphQL UI for developer reference.
+## Task Overview:
+* Gilles provided an overview of his progress on the API documentation and introspection.
+* Gilles demonstrated how to use query name introspection to display API documentation.
+* He discussed using comments to declare documentation on the graph schema.
+## Custom Scalar Creation:
+Gilles explained that custom scalar creation isn't necessary unless special functionalities are needed.
+## Confirmation and Progress:
+* Billy confirmed that the progress looks good.
+* He expressed excitement about the project's advancement.
+## Future Considerations:
+* Gilles asked for feedback on the API structure.
+* Billy suggested focusing on current progress rather than structure, allowing for future cleanup.
+## Code Refactoring Opportunity:
+* Billy highlighted the opportunity to reduce duplicated code through refactoring.
+* He offered assistance with code cleanup and optimization.
+## Additional Questions:
+Billy assured that the current progress is satisfactory.
