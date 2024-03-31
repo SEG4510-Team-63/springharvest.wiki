@@ -35,17 +35,29 @@
 * Set up DevOps tools for continuous integration and code quality monitoring.
 
 # Client meeting 2 - Feb 11th, 2024
-Question about 80% testing, what are the important funcitons to test?
-- The purpose is make the repository look more approachable to new developers since right now the abstract codes are not getting picked up => appears as untested.
-- Proposal: wriet tests within packages to bring up the code coverage.
-
-Any specific security testing requirements that team should adhere to?
-- The library is focused on just components itself => no security needed. However, if needed, be free to add in.
-- Question about whether or not to implement the abstract directly while building the API or just go without abstracting?
-- It depends on how easy it would make the job is. There are Rest components that might be useless when developing Graph components, so the Rest can be swapped out. However, Billy stated that if integrating with other things will make it easier, by all means just do it. 
-
-Question on should the graph API's concepts and components should be separated from the Rest's in the process of developing
-- Yes, user might be concerned about taking too many dependencies into the project that cna make the memory unnessarily big and complex => Strong recommendaiton to make graphAPI a separated component under a folder.
+## Testing Requirements:
+* Aim to achieve 80% test coverage for critical functions in the first semester.
+* Existing abstract code poses a challenge for testing, especially under specific sub-modules.
+* Proposal to write tests within these packages to improve code coverage.
+* Encouragement for unit tests over integration tests for simplicity.
+## Security Testing:
+* No specific security testing requirements identified initially.
+* Project focus is on components, not security features.
+* Billy suggests building security features on top if deemed necessary.
+## API Structure and Organization:
+* Discussion on whether to integrate abstract components directly into the API.
+* Billy recommends flexibility and ease of implementation.
+* Suggestion to separate REST and GraphQL components to maintain modularity.
+* Caution against importing unnecessary dependencies to avoid memory bloat and vulnerability risks.
+* Proposal to create separate sub-modules for REST and GraphQL components.
+## Task Assignment and Project Organization:
+* Billy emphasizes Agile approach and encourages experimentation.
+* Suggestions made to start with examples and refine structure iteratively.
+* Caution about potential complexities in Gradle configurations and merge conflicts.
+* Flexibility granted for individual preferences in code organization.
+## Next Steps:
+* Regular check-ins to review progress and address any emerging issues or challenges.
+* Continual refinement of project structure and testing strategies based on feedback and evolving requirements.
 
 # Client meeting 3 - Feb 25th, 2024
 Showcasing what has been developed so far:
