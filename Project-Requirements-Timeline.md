@@ -1,4 +1,4 @@
-# Initial Requirements
+# High Level Requirements
 * Fork the original repository and setup the project locally to avoid conflicts when changes are made.
 * Benchmark open-source projects on GitHub to understand how to structure SpringHarvest for open-source contributions. This includes setting up automations for issue tracking, pull requests, labeling, milestones, etc.
 * Centralize documentation for SpringHarvest, making it accessible to contributors and users. Explore tools like GitHub Wiki or Swim for documentation management.
