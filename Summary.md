@@ -20,5 +20,7 @@
 #  Documents
 Here is the link to all of our meeting transcripts:
 https://drive.google.com/drive/folders/1L16znplLtBKLDoc57JlO_84gril67aoP?usp=drive_link
+
+Please contact tnguy316@uottawa.ca if you cannot access the documents.
 # Achievement
 # Plans for second semester
