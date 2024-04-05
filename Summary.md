@@ -24,3 +24,5 @@ https://drive.google.com/drive/folders/1L16znplLtBKLDoc57JlO_84gril67aoP?usp=dri
 Please contact tnguy316@uottawa.ca if you cannot access the documents.
 # Achievement
 # Plans for second semester
+
+In the next steps of our development process, we plan to abstract the underlying logic to ensure reusability across various components. This abstraction will facilitate easier integration into different parts of the system and streamline future development efforts. Additionally, we aim to implement comprehensive testing for these abstract components to ensure robustness and reliability. Furthermore, as we progress, we intend to expand our support beyond the current persistence API, accommodating other APIs to enhance flexibility and adaptability within our system architecture.
