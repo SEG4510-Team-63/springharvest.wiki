@@ -17,7 +17,8 @@
 | Gilles Djawa |  |
 | Aimen Mossa |  |
 | Jerry Nguyen  | Initial Project Setup and understanding - 5 hours <br> Learning new Technologies, Tools, and Concepts - 15 hours <br> Developing and Testing - 20 hours <br> Generating Documentation - 10 hours <br> Updating GitHub Wiki - 5 hours |
-
 #  Documents
+Here is the link to all of our meeting transcripts:
+https://drive.google.com/drive/folders/1L16znplLtBKLDoc57JlO_84gril67aoP?usp=drive_link
 # Achievement
 # Plans for second semester
