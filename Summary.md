@@ -2,7 +2,7 @@
 | Member | Contribution |
 |----------|----------|
 | Perseverance Bakwa | Project Manager |
-| Mohamed Diop | Lead Developer |
+| Mohamed Moctar Diop | Lead Developer |
 | Gilles Djawa | Lead Developer    |
 | Aimen Mossa | Quality Assurance Manager |
 | Jerry Nguyen  | Document Manager |
@@ -13,7 +13,13 @@
 | Member | Time Contribution |
 |----------|----------|
 | Perseverance Bakwa |  |
-| Mohamed Diop |  |
+| Mohamed Moctar Diop |
+Initial Project Setup and understanding - 10 hours <br>
+First learning Spring Java, REST, GraphQL, JPA, Docker - 20 hours <br> 
+Building a Java GraphQL simple demo - 5 hours <br> 
+Building a Java GraphQL more complex demo - 5 hours <br> 
+Developing books-catalogue example with GraphQL 40 hours <br> 
+Documenting and commenting the code - 5 hours |
 | Gilles Djawa |  |
 | Aimen Mossa |  |
 | Jerry Nguyen  | Initial Project Setup and understanding - 5 hours <br> Learning new Technologies, Tools, and Concepts - 15 hours <br> Developing and Testing - 20 hours <br> Generating Documentation - 10 hours <br> Updating GitHub Wiki - 5 hours |
