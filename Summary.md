@@ -16,7 +16,7 @@
 | Mohamed Moctar Diop | Initial Project Setup and understanding - 10 hours <br> First learning Spring Java, REST, GraphQL, JPA, Docker - 20 hours <br> Building a Java GraphQL simple demo - 5 hours <br> Building a Java GraphQL more complex demo - 5 hours <br> Developing books-catalogue example with GraphQL 40 hours <br> Documenting and commenting the code - 5 hours |
 | Gilles Djawa |  |
 | Aimen Mossa |  |
-| Jerry Nguyen  | Initial Project Setup and understanding - 5 hours <br> Learning new Technologies, Tools, and Concepts - 15 hours <br> Developing and Testing - 20 hours <br> Generating Documentation - 10 hours <br> Updating GitHub Wiki - 5 hours |
+| Jerry Nguyen  | Initial Project Setup and understanding - 5 hours <br> Learning new Technologies, Tools, and Concepts - 20 hours <br> Developing and Testing - 35 hours <br> Generating Documentation - 10 hours <br> Updating GitHub Wiki - 5 hours |
 #  Documents
 Here is the link to all of our meeting transcripts:
 https://drive.google.com/drive/folders/1L16znplLtBKLDoc57JlO_84gril67aoP?usp=drive_link
