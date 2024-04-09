@@ -12,7 +12,7 @@
 |----------|----------|
 | Perseverance Bakwa |  |
 | Mohamed Moctar Diop |  |
-| Gilles Djawa | Understanding the logic behind existing abstract spring harvest components <br> Understanding current CI/CD workflow <br> Understanding some project requirements regarding the GraphQl API such as what needed to be done for the search <br> Implementing the algorithm allowing us to go from a map to a specification <br> Understanding how modular architecture works in Java|
+| Gilles Djawa | Understanding the logic behind existing abstract spring harvest components <br> Understanding current CI/CD workflow <br><br> Understanding some project requirements regarding the GraphQl API such as what needed to be done for the search <br> Implementing the algorithm allowing us to go from a map to a specification <br> Understanding how modular architecture works in Java|
 | Aimen Mossa |  |
 | Jerry Nguyen |  |
 ## Issues have resolved
