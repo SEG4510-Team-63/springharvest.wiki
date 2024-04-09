@@ -8,7 +8,7 @@
 | Jerry Nguyen  | Document Manager |
 # Issues
 ## Issues have had
-| Member | Time Contribution |
+| Member | Issues |
 |----------|----------|
 | Perseverance Bakwa |  |
 | Mohamed Moctar Diop |  |
@@ -16,6 +16,13 @@
 | Aimen Mossa |  |
 | Jerry Nguyen |  |
 ## Issues have resolved
+| Member | Issues |
+|----------|----------|
+| Perseverance Bakwa |  |
+| Mohamed Moctar Diop |  |
+| Gilles Djawa | Code-wise, I resolved/participated in the resolving of issues such as: Implementing complex queries, mutations, and subscriptions within the GraphQL API; setting up the GraphQl API structure; Adding logic to implement Operators and graphQL expressions on the server side. <br> I also resolved personal issues such as: Understanding how modular architecture works in Java; Understanding the logic behind existing abstract spring harvest components; Understanding some GraphQl API requirements|
+| Aimen Mossa |  |
+| Jerry Nguyen |  |
 # Time Contribution
 | Member | Time Contribution |
 |----------|----------|
