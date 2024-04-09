@@ -10,7 +10,7 @@
 ## Issues have had
 | Member | Issues |
 |----------|----------|
-| Perseverance Bakwa | Understanding the project and it's concepts <br> Has issues understanding the requirements  |
+| Perseverance Bakwa | Understanding the project and it's concepts <br> Issues understanding the requirements  |
 | Mohamed Moctar Diop |  |
 | Gilles Djawa | Understanding the logic behind existing abstract spring harvest components <br> Understanding current CI/CD workflow <br> Understanding some project requirements regarding the GraphQl API such as what needed to be done for the search <br> Implementing the algorithm allowing us to go from a map to a specification <br> Understanding how modular architecture works in Java|
 | Aimen Mossa |  |
