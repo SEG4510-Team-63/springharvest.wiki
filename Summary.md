@@ -12,7 +12,7 @@
 |----------|----------|
 | Perseverance Bakwa |  |
 | Mohamed Moctar Diop |  |
-| Gilles Djawa | Understanding the logic behind existing abstract spring harvest components <br> Understanding current CI/CD workflow <br><br> Understanding some project requirements regarding the GraphQl API such as what needed to be done for the search <br> Implementing the algorithm allowing us to go from a map to a specification <br> Understanding how modular architecture works in Java|
+| Gilles Djawa | Understanding the logic behind existing abstract spring harvest components <br> Understanding current CI/CD workflow <br> Understanding some project requirements regarding the GraphQl API such as what needed to be done for the search <br> Implementing the algorithm allowing us to go from a map to a specification <br> Understanding how modular architecture works in Java|
 | Aimen Mossa |  |
 | Jerry Nguyen |  |
 ## Issues have resolved
@@ -20,7 +20,7 @@
 |----------|----------|
 | Perseverance Bakwa |  |
 | Mohamed Moctar Diop |  |
-| Gilles Djawa | Code-wise, I resolved/participated in the resolving of issues such as: Implementing complex queries, mutations, and subscriptions within the GraphQL API; setting up the GraphQl API structure; Adding logic to implement Operators and graphQL expressions on the server side. <br> I also resolved personal issues such as: Understanding how modular architecture works in Java; Understanding the logic behind existing abstract spring harvest components; Understanding some GraphQl API requirements|
+| Gilles Djawa | Code-wise, I resolved/participated in the resolving of issues such as: Implementing complex queries, mutations, and subscriptions within the GraphQL API; setting up the GraphQl API structure; Adding logic to implement Operators and graphQL expressions on the server side. <br><br> I also resolved personal issues such as: Understanding how modular architecture works in Java; Understanding the logic behind existing abstract spring harvest components; Understanding some GraphQl API requirements|
 | Aimen Mossa |  |
 | Jerry Nguyen |  |
 # Time Contribution
