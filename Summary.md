@@ -10,7 +10,7 @@
 ## Issues have had
 | Member | Issues |
 |----------|----------|
-| Perseverance Bakwa |  |
+| Perseverance Bakwa | Understanding the project and it's concepts <br> Has issues understanding the requirements  |
 | Mohamed Moctar Diop |  |
 | Gilles Djawa | Understanding the logic behind existing abstract spring harvest components <br> Understanding current CI/CD workflow <br> Understanding some project requirements regarding the GraphQl API such as what needed to be done for the search <br> Implementing the algorithm allowing us to go from a map to a specification <br> Understanding how modular architecture works in Java|
 | Aimen Mossa |  |
@@ -26,7 +26,7 @@
 # Time Contribution
 | Member | Time Contribution |
 |----------|----------|
-| Perseverance Bakwa |  |
+| Perseverance Bakwa | Initial Project Setup and understanding - 10 hours <br> Learning Spring boot, new Technologies and concepts - 35 hours <br> Organizing meetings - 5 hours <br> Devlopping a Java GraphQL demo for learning purposes - 6 hours <br> Adding Entity for search purposes - 5 hours  |
 | Mohamed Moctar Diop | Initial Project Setup and understanding - 10 hours <br> First learning Spring Java, REST, GraphQL, JPA, Docker - 20 hours <br> Building a Java GraphQL simple demo - 5 hours <br> Building a Java GraphQL more complex demo - 5 hours <br> Developing books-catalogue example with GraphQL 40 hours <br> Documenting and commenting the code - 5 hours |
 | Gilles Djawa |  Initial Project Setup and understanding - 5 hours <br> Learning Spring boot, gradle SDL, Java versioning, JPA annotation, lombock annotations, PostgreSQL for Docker, liquibase, GraphQL - 30 hours <br> Learning how to set up a repository for open-sourcing - 10 hours <br> Building a spring harvest GrahQL clone to apply freshly learned concepts - 10 hours <br> Implementing GraphQL books-Catalogue example API + GraphQL schema for handling complex search queries + Creation of filter expression builder - 70 hours |
 | Aimen Mossa |  |
