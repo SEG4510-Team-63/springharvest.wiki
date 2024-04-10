@@ -2,11 +2,13 @@
 
 
 # Team members and their current and future roles
-* Gilles Djawa Ndjankeu
-* Perseverance Bakwa
-* Mohamed Moctar Diop
-* Jerry Nguyen
-* Aimen Mossa
+| Member | Role |
+|----------|----------|
+| Perseverance Bakwa | Project Manager |
+| Mohamed Moctar Diop | Lead Developer |
+| Gilles Djawa | Lead Developer    |
+| Aimen Mossa | Quality Assurance Manager |
+| Jerry Nguyen  | Document Manager |
 
 
 # Objectives
