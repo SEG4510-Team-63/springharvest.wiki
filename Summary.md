@@ -13,7 +13,7 @@
 | Perseverance Bakwa | Understanding the project and it's concepts <br> Issues understanding the requirements  |
 | Mohamed Moctar Diop |  |
 | Gilles Djawa | Understanding the logic behind existing abstract spring harvest components <br> Understanding current CI/CD workflow <br> Understanding some project requirements regarding the GraphQl API such as what needed to be done for the search <br> Implementing the algorithm allowing us to go from a map to a specification <br> Understanding how modular architecture works in Java|
-| Aimen Mossa |  |
+| Aimen Mossa | I had difficulty understanding the technologies used in the project. <br> I couldn't run the existing tests initially.|
 | Jerry Nguyen |  |
 ## Issues have resolved
 | Member | Issues |
@@ -21,7 +21,7 @@
 | Perseverance Bakwa |  |
 | Mohamed Moctar Diop |  |
 | Gilles Djawa | Code-wise, I resolved/participated in the resolving of issues such as: Implementing complex queries, mutations, and subscriptions within the GraphQL API; setting up the GraphQl API structure; Adding logic to implement Operators and graphQL expressions on the server side. <br><br> I also resolved personal issues such as: Understanding how modular architecture works in Java; Understanding the logic behind existing abstract spring harvest components; Understanding some GraphQl API requirements|
-| Aimen Mossa |  |
+| Aimen Mossa | I was able to understand the project thoroughly and its components <br> I was able to run the tests and wrote additional tests |
 | Jerry Nguyen |  |
 # Time Contribution
 | Member | Time Contribution |
@@ -37,7 +37,7 @@ https://drive.google.com/drive/folders/1L16znplLtBKLDoc57JlO_84gril67aoP?usp=dri
 
 Please contact tnguy316@uottawa.ca if you cannot access the documents.
 # Achievement
-In our current project, we've overcome several challenges, making significant progress toward our goals. The main challenge is to learn and apply parallelly new technologies like Spring Java, REST, GraphQL, JPA, and Docker. Specifically, we've successfully developed and implemented GraphQL, allowing us to interact with the database through queries. Additionally, we've improved our query capabilities by creating a more advanced algorithm to support complex queries, including the integration of operation expressions for filtering. Our focus on quality is evident in achieving an _% test coverage, ensuring the reliability of our solutions. Through teamwork and practical problem-solving, we're steadily advancing the project towards success.
+In our current project, we've overcome several challenges, making significant progress toward our goals. The main challenge is to learn and apply parallelly new technologies like Spring Java, REST, GraphQL, JPA, and Docker. Specifically, we've successfully developed and implemented GraphQL, allowing us to interact with the database through queries. Additionally, we've improved our query capabilities by creating a more advanced algorithm to support complex queries, including the integration of operation expressions for filtering. Our focus on quality is evident in achieving a 70% test coverage, ensuring the reliability of our solutions. Through teamwork and practical problem-solving, we're steadily advancing the project towards success.
 # Plans for the second semester
 
 In the next steps of our development process, we plan to abstract the underlying logic to ensure reusability across various components. This abstraction will facilitate easier integration into different parts of the system and streamline future development efforts. Additionally, we aim to implement comprehensive testing for these abstract components to ensure robustness and reliability. Furthermore, as we progress, we intend to expand our support beyond the current persistence API, accommodating other APIs to enhance flexibility and adaptability within our system architecture. Furthermore, the team is also aiming for at least 80% test coverage in the next semester.
