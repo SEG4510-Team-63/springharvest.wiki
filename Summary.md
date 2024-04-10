@@ -8,21 +8,24 @@
 | Jerry Nguyen  | Document Manager |
 # Issues
 ## Issues have had
-| Member | Issues |
-|----------|----------|
-| Perseverance Bakwa | Understanding the project and it's concepts <br> Issues understanding the requirements  |
-| Mohamed Moctar Diop |  |
-| Gilles Djawa | Understanding the logic behind existing abstract spring harvest components <br> Understanding current CI/CD workflow <br> Understanding some project requirements regarding the GraphQl API such as what needed to be done for the search <br> Implementing the algorithm allowing us to go from a map to a specification <br> Understanding how modular architecture works in Java|
-| Aimen Mossa | I had difficulty understanding the technologies used in the project. <br> I couldn't run the existing tests initially.|
-| Jerry Nguyen |  |
+* Understanding the project and its concepts
+* Issues understanding the requirements
+* Difficulty understanding the technologies used in the project
+* Initial inability to run existing tests
+* Understanding the logic behind existing abstract Spring harvest components
+* Understanding the current CI/CD workflow
+* Understanding project requirements regarding the GraphQL API, particularly search functionality
+* Implementing the algorithm to transition from a map to a specification
+* Understanding how modular architecture works in Java
 ## Issues have resolved
-| Member | Issues |
-|----------|----------|
-| Perseverance Bakwa |  |
-| Mohamed Moctar Diop |  |
-| Gilles Djawa | Code-wise, I resolved/participated in the resolving of issues such as: Implementing complex queries, mutations, and subscriptions within the GraphQL API; setting up the GraphQl API structure; Adding logic to implement Operators and graphQL expressions on the server side. <br><br> I also resolved personal issues such as: Understanding how modular architecture works in Java; Understanding the logic behind existing abstract spring harvest components; Understanding some GraphQl API requirements|
-| Aimen Mossa | I was able to understand the project thoroughly and its components <br> I was able to run the tests and wrote additional tests |
-| Jerry Nguyen |  |
+* Implemented complex queries, mutations, and subscriptions in the GraphQL API
+* Set up the structure of the GraphQL API
+* Added logic to implement Operators and GraphQL expressions on the server side
+* Gained understanding of modular architecture in Java
+* Understood the logic behind existing abstract Spring harvest components
+* Resolved issues related to GraphQL API requirements
+* Achieved thorough understanding of the project and its components
+* Successfully ran tests and wrote additional tests for comprehensive coverage
 # Time Contribution
 | Member | Time Contribution |
 |----------|----------|
