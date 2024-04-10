@@ -41,6 +41,9 @@ https://drive.google.com/drive/folders/1L16znplLtBKLDoc57JlO_84gril67aoP?usp=dri
 Please contact tnguy316@uottawa.ca if you cannot access the documents.
 # Achievement
 In our current project, we've overcome several challenges, making significant progress toward our goals. The main challenge is to learn and apply parallelly new technologies like Spring Java, REST, GraphQL, JPA, and Docker. Specifically, we've successfully developed and implemented GraphQL, allowing us to interact with the database through queries. Additionally, we've improved our query capabilities by creating a more advanced algorithm to support complex queries, including the integration of operation expressions for filtering. Our focus on quality is evident in achieving a 70% test coverage, ensuring the reliability of our solutions. Through teamwork and practical problem-solving, we're steadily advancing the project towards success.
-# Plans for the second semester
 
+# Important Notes
+* Given the size of the opensource project, the code we've commented on so far is mainly code written by our team. In particular, everything related to GraphQL, i.e. all GraphQL controllers, all GraphQL schemas in consumers/examples/books-catalog and the "component-expressions" component code in producers/components.
+
+# Plans for the second semester
 In the next steps of our development process, we plan to abstract the underlying logic to ensure reusability across various components. This abstraction will facilitate easier integration into different parts of the system and streamline future development efforts. Additionally, we aim to implement comprehensive testing for these abstract components to ensure robustness and reliability. Furthermore, as we progress, we intend to expand our support beyond the current persistence API, accommodating other APIs to enhance flexibility and adaptability within our system architecture. Furthermore, the team is also aiming for at least 80% test coverage in the next semester.
