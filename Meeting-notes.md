@@ -148,3 +148,30 @@ Recommendation from Billy to utilize JUnit 5 annotations for unit testing instea
 * Progress shared on extending base entity schemas for consistent data handling.
 * Examples provided on using GraphQL filters and expressions for targeted data retrieval.
 * Interest expressed in potentially replacing a separate search engine with GraphQL-based filtering.
+
+# Client Meeting 5 - September 23, 2024 (Fall term)
+## QA Requirements for the Semester:
+- Billy voiced a hard requirement  of having a code coverage tool to validate that we achieve over 80% test coverage.
+  - He expressed that Unit tests are acceptable, though integration tests are preferred. However, we can choose whichever way we think  is.
+  - The Code coverage should apply to future features as well.
+  - Expressed an in interest in implementing complex test scenarios assess their suitability.
+- Advivise given to explore potential use of AI to enhance testing processes.
+
+## Project Expectations and Logic:
+- Billy’s current view on the project’s logic is positive but seeks further refinement.
+- Billy’s goals for the semester include:
+  - ### Query Builders: 
+        - Ensure objects returned are optimized (lighter) and provide users with control over the query.
+  - ### GraphQL Implementation: 
+        - Develop robust GraphQL functionality, paving the way for potential code generation in the future.
+  - ### Code Generation Exploration: 
+        - Expressed interest exploring code generation opportunities to streamline logic, shifting complex responsibilities c to a higher protocol level.
+
+## Code Integration Approach:
+- Suggested that the code integration  into the main repository be done incrementally.
+- Billy Adviced to avoid large, monolithic merges by merging frequently throughout development. This reduces the risk of a significant delay if merging is left until the end.
+
+
+
+
+
