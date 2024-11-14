@@ -149,7 +149,7 @@ Recommendation from Billy to utilize JUnit 5 annotations for unit testing instea
 * Examples provided on using GraphQL filters and expressions for targeted data retrieval.
 * Interest expressed in potentially replacing a separate search engine with GraphQL-based filtering.
 
-# Client Meeting 5 - September 23, 2024 (Fall term)
+# Client Meeting 5 - September 23rd, 2024 (Fall term)
 ## QA Requirements for the Semester:
 - Billy voiced a hard requirement  of having a code coverage tool to validate that we achieve over 80% test coverage.
   - He expressed that Unit tests are acceptable, though integration tests are preferred. However, we can choose whichever way we think  is.
