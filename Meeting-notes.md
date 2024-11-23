@@ -171,6 +171,54 @@ Recommendation from Billy to utilize JUnit 5 annotations for unit testing instea
 - Suggested that the code integration  into the main repository be done incrementally.
 - Billy Adviced to avoid large, monolithic merges by merging frequently throughout development. This reduces the risk of a significant delay if merging is left until the end.
 
+# Client Meeting - October 21st, 2024
+##Dropping JPA Specification
+### Reason:
+* Gilles explained that it was decided to drop JPA specifications due to its limitations, particularly the inability to select specific fields in database queries (it was selecting all fields of an object).
+
+### Solution Presented:
+* Gilles introduced a Typed Query Builder, which allows building typed queries from a filter map.
+* Benefits of Typed Queries:
+> Flexibility in specifying fields to query.
+> Easier to handle compared to the static nature of JPA specifications.
+
+### Client Feedback:
+* Billy asked if the new approach involved creating a string resembling SQL syntax (e.g., SELECT X, Y, Z FROM table). Gilles confirmed.
+* Billy expressed satisfaction with the decision to move away from JPA, citing unrelated reasons for his preference against JPA. 
+
+## Query Builder Code and Demonstration
+* Gilles demonstrated the code and explained the implementation details.
+###  Billy's Suggested that:
+* The method signatures should align with the grammar structure of SQL queries (left-to-right sequence).
+* For example, if the root clause is FROM books, the root class should be aligned similarly, with filter classes added in sequence.
+* He recommended restructuring the logic so that filter classes follow the SQL query pattern.
+
+## GraphQL Controller and Query Demonstration
+* Gilles presented an abstract GraphQL controller with a search function.
+> * At this stage, it only prints results (mapper not yet implemented).
+### Demonstration Example:
+* A GraphQL API query to count distinct books where the author's pet name contains "ex."
+### Issue Identified:
+* The count(distinct) clause could not specify which field should be distinct in the count.
+* The challenge is to define the distinct field clearly in the query.
+### Billy's Feedback:
+* Billy expressed curiosity about the Mapper solution and emphasized reducing overhead in the current dynamic search logic.
+* He appreciated how GraphQL maintains the same order in the query structure and results, making entities align perfectly with objects
+
+## Testing
+### Billy's Recommendation:
+* Focus heavily on testing to push the system to its limits.
+* Aim for comprehensive test coverage to identify any missed issues.
+* Make testing a priority during the second semester.
+### QA Update:
+* Aimen reported 80% code coverage, which satisfied Billy.
+
+## Client Feedback Summary:
+* Pleased with the decision to drop JPA and adopt the Typed Query Builder.
+* Satisfied with GraphQL’s alignment of query structure and results.
+* Emphasized the importance of thorough testing.
+* Anticipates future developments, especially for the Mapper.
+
 
 
 
