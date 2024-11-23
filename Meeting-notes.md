@@ -179,8 +179,8 @@ Recommendation from Billy to utilize JUnit 5 annotations for unit testing instea
 ### Solution Presented:
 * Gilles introduced a Typed Query Builder, which allows building typed queries from a filter map.
 * Benefits of Typed Queries:
-> Flexibility in specifying fields to query.
-> Easier to handle compared to the static nature of JPA specifications.
+> * Flexibility in specifying fields to query.
+> * Easier to handle compared to the static nature of JPA specifications.
 
 ### Client Feedback:
 * Billy asked if the new approach involved creating a string resembling SQL syntax (e.g., SELECT X, Y, Z FROM table). Gilles confirmed.
