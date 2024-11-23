@@ -172,7 +172,8 @@ Recommendation from Billy to utilize JUnit 5 annotations for unit testing instea
 - Billy Adviced to avoid large, monolithic merges by merging frequently throughout development. This reduces the risk of a significant delay if merging is left until the end.
 
 # Client Meeting - October 21st, 2024
-##Dropping JPA Specification
+
+## Dropping JPA Specification
 ### Reason:
 * Gilles explained that it was decided to drop JPA specifications due to its limitations, particularly the inability to select specific fields in database queries (it was selecting all fields of an object).
 
