@@ -227,8 +227,7 @@ Recommendation from Billy to utilize JUnit 5 annotations for unit testing instea
 * He emphasized the importance of keeping documentation updated alongside any PRs to ensure nothing is missed.
 * While the initial documentation might be heavy, subsequent PRs should maintain close alignment with updated docs.
 
-##Paging Feature Implementation 
-
+## Paging Feature Implementation 
 * Gilles' Update:
    * The last feature being added is paging in search queries. He demonstrated its functionalities:
        * Sorting direction
@@ -240,7 +239,8 @@ Recommendation from Billy to utilize JUnit 5 annotations for unit testing instea
    * Praised the paging feature and its goal of achieving parity with the existing REST protocol, allowing flexibility for users.
    * Agreed it was a valuable addition and suggested aligning documentation with its implementation.
 
-##Count Query Discussion
+## Count Query Discussion
+
 * Billy suggested exploring the implementation of count queries, particularly focusing on:
    * Adding filters to count queries.
    * Managing complexities such as joins in count queries.
