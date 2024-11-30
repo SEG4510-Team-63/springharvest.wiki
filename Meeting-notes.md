@@ -220,6 +220,21 @@ Recommendation from Billy to utilize JUnit 5 annotations for unit testing instea
 * Emphasized the importance of thorough testing.
 * Anticipates future developments, especially for the Mapper.
 
+# Client Meeting - November 4, 2024
+
+## Integration and Documentation
+* Billy reiterated that integration should proceed as needed, encouraging frequent merges to avoid bottlenecks.
+* He emphasized the importance of keeping documentation updated alongside any PRs to ensure nothing is missed.
+* While the initial documentation might be heavy, subsequent PRs should maintain close alignment with updated docs.
+
+##Paging Feature Implementation 
+### Gilles' Update:
+* The last feature being added is paging in search queries. He demonstrated its functionalities:
+* * Sorting direction
+* * Page size, page, and page index
+* * Sort code columns
+* * Group by clause
+* * Integration of SQL aggregates
 
 
 
