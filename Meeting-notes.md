@@ -235,7 +235,31 @@ Recommendation from Billy to utilize JUnit 5 annotations for unit testing instea
    * Sort code columns
    * Group by clause
    * Integration of SQL aggregates
+### Billy's Response:
+* Praised the paging feature and its goal of achieving parity with the existing REST protocol, allowing flexibility for users.
+* Agreed it was a valuable addition and suggested aligning documentation with its implementation.
 
+##Count Query Discussion
+* Billy suggested exploring the implementation of count queries, particularly focusing on:
+   * Adding filters to count queries.
+   * Managing complexities such as joins in count queries.
+   * Handling "select count distinct" cases with efficiency.
+* Gilles' Response:
+   * Confirmed that filtering and join conditions for count queries are functional.
+   * Acknowledged limitations with "select count distinct" due to inefficiencies:
+       * Current solution involves selecting records first and then counting results.
+* Agreed to document these limitations for clarity and to aid future performance tests.
+
+## Focus for the Remainder of the Semester
+* Gilles voiced concerns about limited time and the need to prioritize tasks due to recent focus on testing.
+* Billy suggested focusing on clean-up tasks to prepare for integration:
+   * Merge conflicts may require extra effort since the repository status is uncertain on the client’s side.
+
+## Key Takeaways:
+1. Paging Feature: A well-received implementation aimed at matching REST protocol functionality. Documentation is critical for its adoption.
+2. Count Queries: Address limitations, document known issues, and focus on making them as robust as possible.
+3. Integration and Clean-Up: Focus on resolving conflicts and preparing the codebase for smooth integration.
+4. Documentation: Ensure all features are thoroughly documented during implementation to streamline transitions and testing.
 
 
 
