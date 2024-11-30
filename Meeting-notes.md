@@ -228,6 +228,7 @@ Recommendation from Billy to utilize JUnit 5 annotations for unit testing instea
 * While the initial documentation might be heavy, subsequent PRs should maintain close alignment with updated docs.
 
 ##Paging Feature Implementation 
+
 * Gilles' Update:
    * The last feature being added is paging in search queries. He demonstrated its functionalities:
        * Sorting direction
