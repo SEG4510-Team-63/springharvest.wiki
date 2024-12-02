@@ -266,6 +266,8 @@ Recommendation from Billy to utilize JUnit 5 annotations for unit testing instea
 
 ## Key Updates and Demos
 
+### GraphQL Features and Implementation
+
 * Joins and Aggregates:
 
    * Gilles showcased support for joint operations, allowing specification of join types (e.g., left, right, inner) or defaulting to an inner join if unspecified.
@@ -273,6 +275,56 @@ Recommendation from Billy to utilize JUnit 5 annotations for unit testing instea
       * Example: Aggregating book data to return average age instead of the book entity.
    * Separated the logic for joins and aggregates to keep filters manageable and simplify usage.
    * Introduced a GraphQL feature allowing field variables for backend operations.
+* Native Query Builder:
+
+   * Started building a native query builder to return SQL as strings. Due to time constraints, completion before semester end is uncertain.
+   * Billy supported this initiative, noting its complexity but potential usefulness.
+* Pagination and Count Query Challenges:
+
+   * Pagination requires separate count queries:
+      * Example: "Count books where exist" is processed before executing the main query.
+   * Gilles acknowledged inefficiencies in "select count distinct" due to backend limitations across different databases (PostgreSQL, MySQL, T-SQL, Oracle).
+   * Billy suggested documenting these limitations for future reference and performance testing.
+
+### Documentation Efforts
+
+* Gilles plans to create a markdown file detailing the formats and logic for query fields, aiming to follow GraphQL syntax closely to minimize changes.
+* Billy recommended integrating documentation into the repository's wiki for easier updates and future use by other developers.
+
+## Client Feedback and Use Cases
+
+### Application Use Cases
+* Client's Objective: Improve efficiency for a recruiting system and other personal projects:
+   * Reduce backend calls and CPU usage for cloud applications.
+   * Transition from REST to GraphQL to streamline queries and reduce request overhead.
+* Frontend Insights:
+   * Built on React, the application often requires nested components and embedded queries.
+   * The data-heavy nature of the system emphasizes the need for efficient backend protocols.
+
+### Faceted Search and Filtering:
+* Client confirmed the application uses complex faceted search, requiring filters across multiple entities (e.g., candidate states, custom labels).
+* Gilles noted current support for right, left, and inner joins via Hibernate, while native SQL could extend this to include full and cross joins.
+* Billy indicated that left, right, and inner joins suffice for most use cases, with additional join types typically needed only for reports or dashboards.
+
+## Challenges and Solutions
+
+* Application Build Issue:
+   * Gilles reported a build issue when pushing code.
+   * Billy provided troubleshooting solutions and offered further assistance.
+
+## Additional Client Remarks
+
+* Code Generation and Schema Development:
+   * Billy reassured Gilles not to focus on schema generation, as it’s a separate and complex task.
+   * Emphasized maintaining rigorous patterns in function names and logic for future code generation compatibility.
+* General Feedback:
+   * Praised the team's work, highlighting its quality and ease of collaboration.
+
+## Next Steps
+1. Mapper Completion: Gilles aims to finish the mapper functionality by the end of the week. Before the end of the semester
+2. Native Query Builder: If not completed, Gilles will document steps for continuation.
+Clean-Up and Integration: Prepare code for post-December 6 review with the client based on the client's availability.
+3. Documentation: Update and align markdown files or repository wiki as necessary.
 
 
 
