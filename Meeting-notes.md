@@ -262,5 +262,18 @@ Recommendation from Billy to utilize JUnit 5 annotations for unit testing instea
 3. Integration and Clean-Up: Focus on resolving conflicts and preparing the codebase for smooth integration.
 4. Documentation: Ensure all features are thoroughly documented during implementation to streamline transitions and testing.
 
+# Client Meeting  - November 18, 2024
+
+## Key Updates and Demos
+
+* Joins and Aggregates:
+
+   * Gilles showcased support for joint operations, allowing specification of join types (e.g., left, right, inner) or defaulting to an inner join if unspecified.
+   * Demonstrated aggregate queries (e.g., average, min, max) which return JSON objects instead of the initial entities.
+      * Example: Aggregating book data to return average age instead of the book entity.
+   * Separated the logic for joins and aggregates to keep filters manageable and simplify usage.
+   * Introduced a GraphQL feature allowing field variables for backend operations.
+
+
 
 
