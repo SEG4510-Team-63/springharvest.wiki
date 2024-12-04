@@ -47,3 +47,55 @@ In our current project, we've overcome several challenges, making significant pr
 
 # Plans for the second semester
 In the next steps of our development process, we plan to abstract the underlying logic to ensure reusability across various components. This abstraction will facilitate easier integration into different parts of the system and streamline future development efforts. Additionally, we aim to implement comprehensive testing for these abstract components to ensure robustness and reliability. Furthermore, as we progress, we intend to expand our support beyond the current persistence API, accommodating other APIs to enhance flexibility and adaptability within our system architecture. Furthermore, the team is also aiming for at least 80% test coverage in the next semester.
+
+# Fall 2024 - Second semester
+| Member | Contribution |
+|----------|----------|
+| Perseverance Bakwa | Project Manager, Documentation |
+| Mohamed Moctar Diop | Lead Developer |
+| Gilles Djawa | Lead Developer    |
+| Aimen Mossa | Quality Assurance Manager |
+| Jerry Nguyen  | Document Manager, Quality Assurance  |
+
+# Issues
+## Issues we have had
+* Merge conflicts, this might be delayed due to unresolved merge conflicts from earlier repository updates.
+* The application builds successfully, but errors occured during code pushes.
+* Aggregate queries return JSON objects instead of the initial entity, which might complicate data handling.
+* Aggregate logic is separate from join logic to avoid complexity, limiting combined functionality.
+* Current support includes only right, left, and inner joins. Full and cross joins are available in native SQL but not in type queries.
+* Complex filters and joins across multiple entities require further optimization.
+* Count Query Limitations: Pagination requires running separate count queries, leading to inefficiencies.
+* "Select count distinct" functionality is unsupported across some databases (e.g., T-SQL, Oracle), limiting its use.
+* Faceted Search Complexity: Filters span multiple entities, increasing the complexity of query building and management.
+* Time Constraints: The native query builder may not be completed before the semester's end.
+* Database Constraints: Differences in database capabilities (e.g., PostgreSQL, MySQL, Oracle) complicate features like "count distinct."
+
+## Issues we have solved
+* GraphQL Joins Implementation:
+   * Added support for right, left, and inner joins, allowing developers to specify join types or default to inner joins.
+   * Demonstrated successful join operations, such as fetching books based on an author's pet name.
+* Aggregate Queries:
+   * Successfully implemented aggregate queries (e.g., average, min, max) to cover functionalities similar to SQL, even though they return JSON objects instead of initial entities.
+   * Separated aggregate logic from join logic to simplify operations and maintain flexibility.
+* Field Variables in GraphQL:
+   * Enabled field variables for operations on backend fields, providing additional flexibility and functionality.
+* Basic Filtering in Count Queries:
+   * Implemented filtering capabilities for count queries, addressing scenarios where filtering applies across multiple entities.
+   * Resolved joining logic for count queries, though inefficiencies in "count distinct" persist.
+* PostgresQL and MySQL Compatibility:
+   * Adapted features to work with databases like PostgreSQL and MySQL while avoiding unsupported operations (e.g., "select count distinct") in other databases.
+
+* Documentation and Standards
+   * Commenting and Formatting Standards:
+      * Added in-line comments to explain logic and database constraints (e.g., why multiple fields cannot be passed to count queries).
+      * Began drafting markdown documentation to detail query structures and formats for future developers. 
+   * Maintained Rigorous Naming Conventions:
+      * Ensured consistent function naming and query structure, making future tasks like code generation easier.  
+* Client Feedback and Adaptations
+* Alignment with Client Use Cases:
+   * Successfully tailored query features and filtering logic to align with complex client requirements, such as faceted searches across entities.
+   * Created efficient mechanisms to track entity states and manage filters based on candidate workflows.
+
+
+
