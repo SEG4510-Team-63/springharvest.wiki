@@ -10,6 +10,7 @@
 # What did we do this semester?
 * We completely abstracted the backend logic, making Springharvest for GraphQL independent of the models or UI it's integrated with.
 * Added support for all major SQL databases (PostgreSQL, MySQL, T-SQL, Oracle, etc.). So Springharvest for GraphQL is also SQL database independent.
+* We have added support for search queries using embedded entities. For example, you can now search for books based on the name of the author's pet. This functionality supports unlimited levels of embedding, allowing queries to work seamlessly even with deeply nested entities, such as seven or more levels. (We take great pride in this achievement, as it, along with the ability to select specific fields in SQL, forms the cornerstone of our project).
 * Enhanced the complexity of search queries that can be performed, eliminating the need for SQL stored procedures for developers using Springharvest.
 * Introduced support for SQL aggregates (average, sum, max, min, group by) and **join operations** directly in GraphQL. Please refer to [the api documentation](https://github.com/SEG4510-Team-63/springharvest/wiki/GraphQL-API-documentation) for examples. 
 * Implemented logic to ensure that fields selected in GraphQL queries correspond directly to fields selected in the SQL statement, optimizing data transfer and reducing unnecessary fetches.
@@ -21,7 +22,7 @@
   * Optimizing SQL query generation and execution paths to reduce latency.
   * Reducing over-fetching by selecting only the necessary fields.
   * Parallelizing independent operations wherever possible to minimize response time.
-* Integrated the [CI/CD pipeline](https://github.com/SEG4510-Team-63/springharvest/actions/runs/12152521207) (the mention failure is due to the absence of token allowing us to push code to the client's main repo) to our project to make sure all the tests pass and that our code also passes the SonarCloud quality gate. The tests results and quality gate results of our code can be visualized [here](https://sonarcloud.io/summary/new_code?id=SEG4510-Team-63_springharvest&pullRequest=35). 
+* Integrated the [CI/CD pipeline](https://github.com/SEG4510-Team-63/springharvest/actions/runs/12152521207) (the mentioned failure is due to the absence of token allowing us to push code to the client's main repo) to our project to make sure all the tests pass and that our code also passes the SonarCloud quality gate. The tests results and quality gate results of our code can be visualized [here](https://sonarcloud.io/summary/new_code?id=SEG4510-Team-63_springharvest&pullRequest=35). 
 
 # Issues
 ## Issues we have had
@@ -48,9 +49,11 @@
    * Enabled field variables for operations on backend fields, providing additional flexibility and functionality.
 * Basic Filtering in Count Queries:
    * Implemented filtering capabilities for count queries, addressing scenarios where filtering applies across multiple entities.
-   * Resolved joining logic for count queries, though inefficiencies in "count distinct" persist.
-* PostgresQL and MySQL Compatibility:
-   * Adapted features to work with databases like PostgreSQL and MySQL while avoiding unsupported operations (e.g., "select count distinct") in other databases.
+   * Resolved joining logic for count queries.
+* T-SQL database Compatibility:
+   * Adapted features to work with all databases while avoiding unsupported operations such as fields concatenation (It allows to perform SQL count operation on multiple fields at the same time.) not supported in some databases (e.g T-SQL, Oracle). We allow to perform count on 1 single field per query which is supported by all databases.
+* N-level search problem:
+ * We can now perform searches on an entity using any other entity embedded within it, regardless of the level of embedding. For example, it is possible to fetch orders based on a customer's address's geolocation (four levels of embedding (order, customer, address, geo-location)).
 
 * Documentation and Standards
    * Commenting and Formatting Standards:
