@@ -53,7 +53,7 @@
 * T-SQL database Compatibility:
    * Adapted features to work with all databases while avoiding unsupported operations such as fields concatenation (It allows to perform SQL count operation on multiple fields at the same time.) not supported in some databases (e.g T-SQL, Oracle). We allow to perform count on 1 single field per query which is supported by all databases.
 * N-level search problem:
- * We can now perform searches on an entity using any other entity embedded within it, regardless of the level of embedding. For example, it is possible to fetch orders based on a customer's address's geolocation (four levels of embedding (order, customer, address, geo-location)).
+   * We can now perform searches on an entity using any other entity embedded within it, regardless of the level of embedding. For example, it is possible to fetch orders based on a customer's address's geolocation (four levels of embedding (order, customer, address, geo-location)).
 
 * Documentation and Standards
    * Commenting and Formatting Standards:
