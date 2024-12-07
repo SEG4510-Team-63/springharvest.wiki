@@ -21,6 +21,7 @@
   * Optimizing SQL query generation and execution paths to reduce latency.
   * Reducing over-fetching by selecting only the necessary fields.
   * Parallelizing independent operations wherever possible to minimize response time.
+* Integrated the CI/CD pipeline to our project to make sure all the tests pass and that our code also passes the SonarCloud quality gate. The tests results and quality gate results of our code can be visualized [here](https://sonarcloud.io/summary/new_code?id=SEG4510-Team-63_springharvest&pullRequest=35). 
 
 # Issues
 ## Issues we have had
