@@ -57,6 +57,21 @@ In the next steps of our development process, we plan to abstract the underlying
 | Aimen Mossa | Quality Assurance Manager |
 | Jerry Nguyen  | Document Manager, Quality Assurance  |
 
+# What did we do this semester?
+* We completely abstracted the backend logic, making Springharvest for GraphQL independent of the models or UI it's integrated with.
+* Added support for all major SQL databases (PostgreSQL, MySQL, T-SQL, Oracle, etc.). So Springharvest for GraphQL is also SQL database independent.
+* Enhanced the complexity of search queries that can be performed, eliminating the need for SQL stored procedures for developers using Springharvest.
+* Introduced support for SQL aggregates (average, sum, max, min, group by) and **join operations** directly in GraphQL. Please refer to [the api documentation](https://github.com/SEG4510-Team-63/springharvest/wiki/GraphQL-API-documentation) for examples. 
+* Implemented logic to ensure that fields selected in GraphQL queries correspond directly to fields selected in the SQL statement, optimizing data transfer and reducing unnecessary fetches.
+* **Transitioned from JPA specifications to Typed Queries and Criteria API** to translate GraphQL queries into SQL queries. JPA specifications do not support selecting specific entity fields, **prompting us to rebuild our logic from scratch from what we did in the winter** (We basically started over) to leverage Typed Queries and Criteria API.
+* Added support for SQL's DISTINCT clause directly in GraphQL, which can be used for normal searches, aggregate queries, grouping, and count operations.
+* Developed comprehensive tests for all abstract logic.
+* Implemented tests for the existing REST code that came with the repository.
+* Considerably improved the execution speed of the API by:
+  * Optimizing SQL query generation and execution paths to reduce latency.
+  * Reducing over-fetching by selecting only the necessary fields.
+  * Parallelizing independent operations wherever possible to minimize response time.
+
 # Issues
 ## Issues we have had
 * Merge conflicts, this might be delayed due to unresolved merge conflicts from earlier repository updates.
